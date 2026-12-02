@@ -1,7 +1,7 @@
 {
   "version": "3.0.0",
-  "generatedAt": "2026-12-02T03:58:42.158Z",
-  "snapshotAt": "2026-12-02T03:56:42+00:00",
+  "generatedAt": "2026-12-02T04:40:23.991Z",
+  "snapshotAt": "2026-12-02T04:36:21+00:00",
   "costBps": 20,
   "stressCostBps": 40,
   "assumptions": [
@@ -28,7 +28,7 @@
   },
   "assets": {
     "AEFES": {
-      "signature": "4e5f44f3",
+      "signature": "2e173de6",
       "lastDate": "2026-12-01",
       "bars": 1254,
       "full": {
@@ -4512,7 +4512,7 @@
       "buyHoldLater": 0.3001780869398927
     },
     "ALBRK": {
-      "signature": "38861b4a",
+      "signature": "9e8c5a6c",
       "lastDate": "2026-12-01",
       "bars": 1253,
       "full": {
@@ -8827,7 +8827,7 @@
       "buyHoldLater": -0.3380273466672098
     },
     "BIMAS": {
-      "signature": "c6b5f9a6",
+      "signature": "6d4ff050",
       "lastDate": "2026-12-01",
       "bars": 1254,
       "full": {
@@ -10248,7 +10248,7 @@
       "buyHoldLater": 1.0740840416545185
     },
     "BRYAT": {
-      "signature": "c59e8aa",
+      "signature": "33729057",
       "lastDate": "2026-12-01",
       "bars": 1253,
       "full": {
@@ -18088,7 +18088,7 @@
       "buyHoldLater": 0.2857557612048629
     },
     "ENTRA": {
-      "signature": "be81af76",
+      "signature": "3015e3b9",
       "lastDate": "2026-12-01",
       "bars": 663,
       "full": {
@@ -18888,7 +18888,7 @@
       "buyHoldLater": 0.29914090411415817
     },
     "EUREN": {
-      "signature": "f402669c",
+      "signature": "6d8e8871",
       "lastDate": "2026-12-01",
       "bars": 1123,
       "full": {
@@ -24350,7 +24350,7 @@
       "buyHoldLater": 0.03515240261834429
     },
     "ISDMR": {
-      "signature": "8b854e74",
+      "signature": "c2d8ff9a",
       "lastDate": "2026-12-01",
       "bars": 1253,
       "full": {
@@ -37484,7 +37484,7 @@
       "buyHoldLater": -0.09033643813289971
     },
     "TCKRC": {
-      "signature": "5f1d8585",
+      "signature": "e0c8a1c3",
       "lastDate": "2026-12-01",
       "bars": 570,
       "full": {
@@ -40235,7 +40235,7 @@
       "buyHoldLater": 0.11821760407654214
     },
     "TRGYO": {
-      "signature": "42762f5b",
+      "signature": "62033a60",
       "lastDate": "2026-12-01",
       "bars": 1253,
       "full": {
@@ -45535,7 +45535,7 @@
       "buyHoldLater": 0.26581262503077174
     },
     "VESTL": {
-      "signature": "acd10663",
+      "signature": "86781216",
       "lastDate": "2026-12-01",
       "bars": 1253,
       "full": {
