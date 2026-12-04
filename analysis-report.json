@@ -1,7 +1,7 @@
 {
   "version": "3.0.0",
-  "generatedAt": "2026-12-04T21:35:37.947Z",
-  "snapshotAt": "2026-12-04T21:30:51+00:00",
+  "generatedAt": "2026-12-04T22:47:04.098Z",
+  "snapshotAt": "2026-12-04T22:44:29+00:00",
   "costBps": 20,
   "stressCostBps": 40,
   "assumptions": [
@@ -1953,7 +1953,7 @@
       "buyHoldLater": -0.021717581785581475
     },
     "AKCNS": {
-      "signature": "1280fd35",
+      "signature": "915a6054",
       "lastDate": "2026-12-04",
       "bars": 1253,
       "full": {
@@ -11760,7 +11760,7 @@
       "buyHoldLater": -0.4774032182548483
     },
     "CCOLA": {
-      "signature": "c1daeb6f",
+      "signature": "96eac694",
       "lastDate": "2026-12-04",
       "bars": 1254,
       "full": {
@@ -13077,7 +13077,7 @@
       "buyHoldLater": -0.44962373134121336
     },
     "CWENE": {
-      "signature": "1b99ce80",
+      "signature": "35ec6deb",
       "lastDate": "2026-12-04",
       "bars": 896,
       "full": {
@@ -18075,7 +18075,7 @@
       "buyHoldLater": 0.2718863859582423
     },
     "ENTRA": {
-      "signature": "622d3437",
+      "signature": "fe31916",
       "lastDate": "2026-12-04",
       "bars": 666,
       "full": {
@@ -38116,7 +38116,7 @@
       "buyHoldLater": 0.10098791963112097
     },
     "TKFEN": {
-      "signature": "e262f8b7",
+      "signature": "f0609240",
       "lastDate": "2026-12-04",
       "bars": 1254,
       "full": {
@@ -39615,7 +39615,7 @@
       "buyHoldLater": 0.3989314564036759
     },
     "TRENJ": {
-      "signature": "59c76db5",
+      "signature": "bdb278c2",
       "lastDate": "2026-12-04",
       "bars": 1253,
       "full": {
@@ -41956,9 +41956,9 @@
       "buyHoldLater": -0.24218626576633973
     },
     "TTKOM": {
-      "signature": "8fd76100",
-      "lastDate": "2026-12-04",
-      "bars": 1253,
+      "signature": "3ff74cb2",
+      "lastDate": "2026-12-03",
+      "bars": 1252,
       "full": {
         "trades": [
           {
@@ -42386,7 +42386,7 @@
         "compoundedReturn": -0.24967676618671397,
         "closedTradeDrawdown": 0.3673240794458503,
         "startDate": "2022-02-25",
-        "endDate": "2026-12-04"
+        "endDate": "2026-12-03"
       },
       "later": {
         "trades": [
@@ -42502,17 +42502,17 @@
         "profitFactor": 0.3545788021233092,
         "compoundedReturn": -0.19046049530014952,
         "closedTradeDrawdown": 0.19046049530014952,
-        "startDate": "2025-06-11",
-        "endDate": "2026-12-04"
+        "startDate": "2025-06-10",
+        "endDate": "2026-12-03"
       },
       "stress": {
         "count": 5,
         "meanReturn": -0.02766913452419766
       },
-      "buyHoldLater": -0.24358157838843375
+      "buyHoldLater": -0.22563399678830798
     },
     "TTRAK": {
-      "signature": "c7e9d1cd",
+      "signature": "ebd01754",
       "lastDate": "2026-12-04",
       "bars": 1253,
       "full": {
@@ -43585,7 +43585,7 @@
       "buyHoldLater": -0.28256896169347134
     },
     "TUPRS": {
-      "signature": "6b6c9c29",
+      "signature": "26f1d3aa",
       "lastDate": "2026-12-04",
       "bars": 1253,
       "full": {
