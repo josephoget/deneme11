@@ -1,7 +1,7 @@
 {
   "version": "3.0.0",
-  "generatedAt": "2026-12-07T20:31:59.143Z",
-  "snapshotAt": "2026-12-07T20:29:23+00:00",
+  "generatedAt": "2026-12-07T20:55:40.559Z",
+  "snapshotAt": "2026-12-07T20:51:04+00:00",
   "costBps": 20,
   "stressCostBps": 40,
   "assumptions": [
@@ -4021,7 +4021,7 @@
       "buyHoldLater": 0.9283141655567253
     },
     "ALARK": {
-      "signature": "42d5da44",
+      "signature": "7a9d6d7f",
       "lastDate": "2026-12-07",
       "bars": 1253,
       "full": {
@@ -6268,7 +6268,7 @@
       "buyHoldLater": -0.04496251006261709
     },
     "ARCLK": {
-      "signature": "7ff39cde",
+      "signature": "498b9c2a",
       "lastDate": "2026-12-07",
       "bars": 1253,
       "full": {
@@ -15337,7 +15337,7 @@
       "buyHoldLater": -0.2457974224960484
     },
     "EGEEN": {
-      "signature": "7357d660",
+      "signature": "edf6977a",
       "lastDate": "2026-12-07",
       "bars": 1253,
       "full": {
@@ -16332,7 +16332,7 @@
       "buyHoldLater": -0.0643202808557084
     },
     "EKGYO": {
-      "signature": "e40e9d9",
+      "signature": "914aa182",
       "lastDate": "2026-12-07",
       "bars": 1253,
       "full": {
@@ -24351,7 +24351,7 @@
       "buyHoldLater": 0.020544677069219253
     },
     "ISDMR": {
-      "signature": "a677ca66",
+      "signature": "4430777a",
       "lastDate": "2026-12-07",
       "bars": 1253,
       "full": {
@@ -28809,7 +28809,7 @@
       "buyHoldLater": -0.3655565256310601
     },
     "MAVI": {
-      "signature": "8645f196",
+      "signature": "55764a9d",
       "lastDate": "2026-12-07",
       "bars": 1254,
       "full": {
@@ -30796,7 +30796,7 @@
       "buyHoldLater": -0.21868707030383694
     },
     "OTKAR": {
-      "signature": "76c8784d",
+      "signature": "364bcbe4",
       "lastDate": "2026-12-07",
       "bars": 1251,
       "full": {
@@ -34539,7 +34539,7 @@
       "buyHoldLater": -0.6015968063872255
     },
     "SISE": {
-      "signature": "7b18a47f",
+      "signature": "81f310f7",
       "lastDate": "2026-12-07",
       "bars": 1253,
       "full": {
