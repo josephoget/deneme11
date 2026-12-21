@@ -1,7 +1,7 @@
 {
   "version": "3.0.0",
-  "generatedAt": "2026-12-21T16:39:25.828Z",
-  "snapshotAt": "2026-12-21T16:36:55+00:00",
+  "generatedAt": "2026-12-21T16:59:28.077Z",
+  "snapshotAt": "2026-12-21T16:56:07+00:00",
   "costBps": 20,
   "stressCostBps": 40,
   "assumptions": [
@@ -4938,7 +4938,7 @@
       "buyHoldLater": -0.06624251497005984
     },
     "ALTNY": {
-      "signature": "f829f56a",
+      "signature": "858421cd",
       "lastDate": "2026-12-21",
       "bars": 652,
       "full": {
@@ -5156,7 +5156,7 @@
       "buyHoldLater": -0.28563951787940833
     },
     "ANHYT": {
-      "signature": "7c84e8ae",
+      "signature": "bbb4d202",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -7237,7 +7237,7 @@
       "buyHoldLater": 1.5378029132114985
     },
     "ASTOR": {
-      "signature": "e36202a0",
+      "signature": "45b20a75",
       "lastDate": "2026-12-21",
       "bars": 980,
       "full": {
@@ -19223,7 +19223,7 @@
       "buyHoldLater": -0.7043549788032005
     },
     "FENER": {
-      "signature": "ad26721b",
+      "signature": "dc21c997",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -20524,7 +20524,7 @@
       "buyHoldLater": -0.3288402866747222
     },
     "GLYHO": {
-      "signature": "56ad79dc",
+      "signature": "22567a3",
       "lastDate": "2026-12-21",
       "bars": 1254,
       "full": {
@@ -28526,7 +28526,7 @@
       "buyHoldLater": 0.5415864152501308
     },
     "LMKDC": {
-      "signature": "d2dc485a",
+      "signature": "c239b0d8",
       "lastDate": "2026-12-21",
       "bars": 706,
       "full": {
@@ -39589,7 +39589,7 @@
       "buyHoldLater": 0.420153726415081
     },
     "TRENJ": {
-      "signature": "a59278bb",
+      "signature": "7e46c2d",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -40171,7 +40171,7 @@
       "buyHoldLater": 0.16144949830141408
     },
     "TRGYO": {
-      "signature": "a68b5de5",
+      "signature": "44a91ac4",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -44541,7 +44541,7 @@
       "buyHoldLater": -0.3677302258228642
     },
     "ULKER": {
-      "signature": "a77b73ae",
+      "signature": "e79f2e02",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
