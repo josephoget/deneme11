@@ -1,7 +1,7 @@
 {
   "version": "3.0.0",
-  "generatedAt": "2026-12-22T14:50:49.622Z",
-  "snapshotAt": "2026-12-22T14:47:14+00:00",
+  "generatedAt": "2026-12-22T15:08:54.005Z",
+  "snapshotAt": "2026-12-22T15:04:37+00:00",
   "costBps": 20,
   "stressCostBps": 40,
   "assumptions": [
@@ -28,7 +28,7 @@
   },
   "assets": {
     "AEFES": {
-      "signature": "258e390c",
+      "signature": "7bc06342",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -597,7 +597,7 @@
       "buyHoldLater": 0.04493469201946976
     },
     "AGHOL": {
-      "signature": "571a5fc8",
+      "signature": "7905a7fe",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -1062,7 +1062,7 @@
       "buyHoldLater": -0.0292797287488904
     },
     "AHGAZ": {
-      "signature": "23ddc1f7",
+      "signature": "9a2efa08",
       "lastDate": "2026-12-21",
       "bars": 997,
       "full": {
@@ -1423,7 +1423,7 @@
       "buyHoldLater": 0.7411473530450343
     },
     "AKBNK": {
-      "signature": "2767228b",
+      "signature": "4717b1a9",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -1953,7 +1953,7 @@
       "buyHoldLater": -0.03672851610835748
     },
     "AKCNS": {
-      "signature": "f144bedb",
+      "signature": "1bc9470",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -2548,7 +2548,7 @@
       "buyHoldLater": 0.13695983889556684
     },
     "AKFYE": {
-      "signature": "c7d6d31d",
+      "signature": "486175f1",
       "lastDate": "2026-12-21",
       "bars": 944,
       "full": {
@@ -3052,7 +3052,7 @@
       "buyHoldLater": -0.1448636744529509
     },
     "AKSA": {
-      "signature": "4da97304",
+      "signature": "c59edd5a",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -3465,7 +3465,7 @@
       "buyHoldLater": 0.11028561549566773
     },
     "AKSEN": {
-      "signature": "c1ff44ca",
+      "signature": "557cd12d",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -3995,7 +3995,7 @@
       "buyHoldLater": 0.9773227562051852
     },
     "ALARK": {
-      "signature": "56b493b",
+      "signature": "6807e341",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -4486,7 +4486,7 @@
       "buyHoldLater": 0.3648998158359036
     },
     "ALBRK": {
-      "signature": "b1cecdf4",
+      "signature": "51f9c9fd",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -4925,7 +4925,7 @@
       "buyHoldLater": -0.06624251497005984
     },
     "ALTNY": {
-      "signature": "119c43c8",
+      "signature": "bd4f99b",
       "lastDate": "2026-12-21",
       "bars": 652,
       "full": {
@@ -5143,7 +5143,7 @@
       "buyHoldLater": -0.28563951787940833
     },
     "ANHYT": {
-      "signature": "d7d258c5",
+      "signature": "c4b58a76",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -5751,7 +5751,7 @@
       "buyHoldLater": 0.08560289564602641
     },
     "ANSGR": {
-      "signature": "f10ae047",
+      "signature": "8894890",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -6216,7 +6216,7 @@
       "buyHoldLater": -0.04871074380980278
     },
     "ARCLK": {
-      "signature": "638816b6",
+      "signature": "63783c22",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -6616,7 +6616,7 @@
       "buyHoldLater": -0.5325281218737301
     },
     "ASELS": {
-      "signature": "5b14ee26",
+      "signature": "769550fb",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -7211,7 +7211,7 @@
       "buyHoldLater": 1.5378029132114985
     },
     "ASTOR": {
-      "signature": "cf22e839",
+      "signature": "5b75f63d",
       "lastDate": "2026-12-21",
       "bars": 980,
       "full": {
@@ -7663,7 +7663,7 @@
       "buyHoldLater": 0.5121494476431889
     },
     "AYGAZ": {
-      "signature": "41a6489f",
+      "signature": "be7232f7",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -8180,7 +8180,7 @@
       "buyHoldLater": 0.926677868215569
     },
     "BERA": {
-      "signature": "aaefbfab",
+      "signature": "d297187a",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -8775,7 +8775,7 @@
       "buyHoldLater": -0.33504947400572527
     },
     "BIMAS": {
-      "signature": "3e7497c6",
+      "signature": "57649461",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -9357,7 +9357,7 @@
       "buyHoldLater": 0.6875918025503838
     },
     "BINHO": {
-      "signature": "91580e81",
+      "signature": "6363cc49",
       "lastDate": "2026-12-21",
       "bars": 687,
       "full": {
@@ -9640,7 +9640,7 @@
       "buyHoldLater": -0.6926297941750906
     },
     "BRSAN": {
-      "signature": "94045002",
+      "signature": "8ac85806",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -10170,7 +10170,7 @@
       "buyHoldLater": 1.1991223901403543
     },
     "BRYAT": {
-      "signature": "a2795fe1",
+      "signature": "fbb41a62",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -10700,7 +10700,7 @@
       "buyHoldLater": -0.3324085200831991
     },
     "BTCIM": {
-      "signature": "23af0fa7",
+      "signature": "54314d84",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -11243,7 +11243,7 @@
       "buyHoldLater": -0.641437125748503
     },
     "CANTE": {
-      "signature": "fe4d16fb",
+      "signature": "7204065",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -11708,7 +11708,7 @@
       "buyHoldLater": -0.49874107993163996
     },
     "CCOLA": {
-      "signature": "993900bf",
+      "signature": "19da557",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -12264,7 +12264,7 @@
       "buyHoldLater": 0.6202901003938945
     },
     "CIMSA": {
-      "signature": "80a9c967",
+      "signature": "937e581f",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -12638,7 +12638,7 @@
       "buyHoldLater": -0.09884989915690656
     },
     "CVKMD": {
-      "signature": "d2a7621e",
+      "signature": "6e0e4ed4",
       "lastDate": "2026-12-21",
       "bars": 924,
       "full": {
@@ -13025,7 +13025,7 @@
       "buyHoldLater": -0.4660965621586769
     },
     "CWENE": {
-      "signature": "9be02b83",
+      "signature": "eb3870d0",
       "lastDate": "2026-12-21",
       "bars": 907,
       "full": {
@@ -13386,7 +13386,7 @@
       "buyHoldLater": -0.45424733106237614
     },
     "DOAS": {
-      "signature": "6b2e19c2",
+      "signature": "f4954ef0",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -13851,7 +13851,7 @@
       "buyHoldLater": -0.39653633908653285
     },
     "DOHOL": {
-      "signature": "c1262c3c",
+      "signature": "91576b40",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -14277,7 +14277,7 @@
       "buyHoldLater": 0.19866477838186203
     },
     "ECILC": {
-      "signature": "d5da4ff",
+      "signature": "a5e1b172",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -14781,7 +14781,7 @@
       "buyHoldLater": -0.009577061055371039
     },
     "ECZYT": {
-      "signature": "69acae04",
+      "signature": "842b0e89",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -15259,7 +15259,7 @@
       "buyHoldLater": -0.209657381402387
     },
     "EGEEN": {
-      "signature": "31bb053f",
+      "signature": "4dc79045",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -15711,7 +15711,7 @@
       "buyHoldLater": -0.4396357197421735
     },
     "EGGUB": {
-      "signature": "5430b0a9",
+      "signature": "333f3e5a",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -16254,7 +16254,7 @@
       "buyHoldLater": -0.21484607386897514
     },
     "EKGYO": {
-      "signature": "759148f7",
+      "signature": "f956af90",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -16693,7 +16693,7 @@
       "buyHoldLater": -0.08283005475428096
     },
     "ENERY": {
-      "signature": "432c9442",
+      "signature": "bbd27095",
       "lastDate": "2026-12-21",
       "bars": 836,
       "full": {
@@ -17145,7 +17145,7 @@
       "buyHoldLater": 0.6471638313331496
     },
     "ENJSA": {
-      "signature": "ddd8b25c",
+      "signature": "3a59f161",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -17610,7 +17610,7 @@
       "buyHoldLater": 0.8958004955530048
     },
     "ENKAI": {
-      "signature": "f1a63355",
+      "signature": "4c97d986",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -17984,7 +17984,7 @@
       "buyHoldLater": 0.25400056636321433
     },
     "ENTRA": {
-      "signature": "2192d52f",
+      "signature": "8e2c6c51",
       "lastDate": "2026-12-21",
       "bars": 677,
       "full": {
@@ -18293,7 +18293,7 @@
       "buyHoldLater": -0.01281991715626618
     },
     "EREGL": {
-      "signature": "204adfe4",
+      "signature": "78696019",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -18784,7 +18784,7 @@
       "buyHoldLater": 0.18802837107915815
     },
     "EUREN": {
-      "signature": "9ce211e7",
+      "signature": "9e9754b8",
       "lastDate": "2026-12-21",
       "bars": 1137,
       "full": {
@@ -19197,7 +19197,7 @@
       "buyHoldLater": -0.7043549788032005
     },
     "FENER": {
-      "signature": "92f7ad4b",
+      "signature": "74bbb889",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -19558,7 +19558,7 @@
       "buyHoldLater": -0.8306829418109104
     },
     "FROTO": {
-      "signature": "459308dc",
+      "signature": "2c274101",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -19932,7 +19932,7 @@
       "buyHoldLater": -0.2563767974060255
     },
     "GARAN": {
-      "signature": "df8eb5bb",
+      "signature": "266be43",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -20345,7 +20345,7 @@
       "buyHoldLater": 0.1794610999226105
     },
     "GLRMK": {
-      "signature": "c7c1decb",
+      "signature": "ac0b8df0",
       "lastDate": "2026-12-21",
       "bars": 483,
       "full": {
@@ -20498,7 +20498,7 @@
       "buyHoldLater": -0.3288402866747222
     },
     "GLYHO": {
-      "signature": "5dfeca53",
+      "signature": "555098e8",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -21093,7 +21093,7 @@
       "buyHoldLater": 0.8893739239079093
     },
     "GRSEL": {
-      "signature": "262ffd87",
+      "signature": "638c64e2",
       "lastDate": "2026-12-21",
       "bars": 1198,
       "full": {
@@ -21584,7 +21584,7 @@
       "buyHoldLater": -0.25277730005611065
     },
     "GUBRF": {
-      "signature": "d7605347",
+      "signature": "c1d28ef0",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -22205,7 +22205,7 @@
       "buyHoldLater": 0.20499180211006562
     },
     "GWIND": {
-      "signature": "f74585e5",
+      "signature": "fb0ad911",
       "lastDate": "2026-12-21",
       "bars": 1251,
       "full": {
@@ -22709,7 +22709,7 @@
       "buyHoldLater": -0.19535680725705395
     },
     "HALKB": {
-      "signature": "45a2337e",
+      "signature": "44f2dc25",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -23317,7 +23317,7 @@
       "buyHoldLater": 0.5115298511249238
     },
     "HEKTS": {
-      "signature": "2bf78940",
+      "signature": "146563c3",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -23691,7 +23691,7 @@
       "buyHoldLater": -0.5168864927951407
     },
     "ISCTR": {
-      "signature": "38ad735e",
+      "signature": "58aee96c",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -24286,7 +24286,7 @@
       "buyHoldLater": -0.025328947931044454
     },
     "ISDMR": {
-      "signature": "7df6fa89",
+      "signature": "4fdf5610",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -24829,7 +24829,7 @@
       "buyHoldLater": 0.45095680535589566
     },
     "ISMEN": {
-      "signature": "a76eda36",
+      "signature": "8ad41980",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -25268,7 +25268,7 @@
       "buyHoldLater": -0.2858386665789052
     },
     "KARSN": {
-      "signature": "74913c3c",
+      "signature": "3f5a8ae2",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -25915,7 +25915,7 @@
       "buyHoldLater": -0.31810901205445463
     },
     "KATMR": {
-      "signature": "c60d200b",
+      "signature": "eb304277",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -26393,7 +26393,7 @@
       "buyHoldLater": -0.39905663533268654
     },
     "KCAER": {
-      "signature": "787054d2",
+      "signature": "d2a4e96a",
       "lastDate": "2026-12-21",
       "bars": 1121,
       "full": {
@@ -26871,7 +26871,7 @@
       "buyHoldLater": -0.4069372655340784
     },
     "KCHOL": {
-      "signature": "ffbb7d4",
+      "signature": "42ca5779",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -27375,7 +27375,7 @@
       "buyHoldLater": 0.273457310808477
     },
     "KORDS": {
-      "signature": "70a41e6",
+      "signature": "505c10e9",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -27814,7 +27814,7 @@
       "buyHoldLater": -0.2153808429677888
     },
     "KRDMD": {
-      "signature": "6d638dfc",
+      "signature": "ac63394d",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -28487,7 +28487,7 @@
       "buyHoldLater": 0.5415864152501308
     },
     "LMKDC": {
-      "signature": "c7163645",
+      "signature": "f7b36c5f",
       "lastDate": "2026-12-21",
       "bars": 706,
       "full": {
@@ -28718,7 +28718,7 @@
       "buyHoldLater": -0.3931545188558383
     },
     "MAVI": {
-      "signature": "e669710f",
+      "signature": "ce9cff49",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -29144,7 +29144,7 @@
       "buyHoldLater": -0.27071961899584673
     },
     "MGROS": {
-      "signature": "7f14353b",
+      "signature": "c8651b89",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -29609,7 +29609,7 @@
       "buyHoldLater": -0.1079326017142691
     },
     "MPARK": {
-      "signature": "b91a5a1",
+      "signature": "7a3885a0",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -30061,7 +30061,7 @@
       "buyHoldLater": 0.3887020691382532
     },
     "OBAMS": {
-      "signature": "74afddc9",
+      "signature": "96b5b5e6",
       "lastDate": "2026-12-21",
       "bars": 701,
       "full": {
@@ -30240,7 +30240,7 @@
       "buyHoldLater": -0.6791239143334952
     },
     "ODAS": {
-      "signature": "18689e21",
+      "signature": "b3fd3b8d",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -30705,7 +30705,7 @@
       "buyHoldLater": -0.3106143085729368
     },
     "OTKAR": {
-      "signature": "410ab6f7",
+      "signature": "f18a4f13",
       "lastDate": "2026-12-21",
       "bars": 1250,
       "full": {
@@ -31209,7 +31209,7 @@
       "buyHoldLater": -0.2291482182215373
     },
     "OYAKC": {
-      "signature": "de61f6b",
+      "signature": "df7e4898",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -31713,7 +31713,7 @@
       "buyHoldLater": -0.16762194648797646
     },
     "PAHOL": {
-      "signature": "6bf25388",
+      "signature": "847d427e",
       "lastDate": "2026-12-21",
       "bars": 272,
       "full": {
@@ -31801,7 +31801,7 @@
       "buyHoldLater": -0.5414063958414106
     },
     "PETKM": {
-      "signature": "44c71dd2",
+      "signature": "27792115",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -32357,7 +32357,7 @@
       "buyHoldLater": -0.12520881498394076
     },
     "PGSUS": {
-      "signature": "97f90259",
+      "signature": "dde903d3",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -32731,7 +32731,7 @@
       "buyHoldLater": -0.2699350755546025
     },
     "RGYAS": {
-      "signature": "e1a46078",
+      "signature": "3f880753",
       "lastDate": "2026-12-21",
       "bars": 662,
       "full": {
@@ -32949,7 +32949,7 @@
       "buyHoldLater": -0.024794733280274817
     },
     "RYSAS": {
-      "signature": "208cdebb",
+      "signature": "ccea530d",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -33583,7 +33583,7 @@
       "buyHoldLater": 0.6055054070962553
     },
     "SAHOL": {
-      "signature": "db3db421",
+      "signature": "610f3a62",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -34074,7 +34074,7 @@
       "buyHoldLater": -0.0627992018048974
     },
     "SASA": {
-      "signature": "822401ff",
+      "signature": "133b95e5",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -34474,7 +34474,7 @@
       "buyHoldLater": -0.5504130627633621
     },
     "SISE": {
-      "signature": "78f9e6b0",
+      "signature": "c83fe0c6",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -34952,7 +34952,7 @@
       "buyHoldLater": -0.09511497863262441
     },
     "SNGYO": {
-      "signature": "7f432a53",
+      "signature": "330f4a97",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -35508,7 +35508,7 @@
       "buyHoldLater": -0.4832740533969655
     },
     "SOKM": {
-      "signature": "eb27880",
+      "signature": "fd72d919",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -36064,7 +36064,7 @@
       "buyHoldLater": 0.06521712257343659
     },
     "TABGD": {
-      "signature": "a1f920f7",
+      "signature": "b1fe6944",
       "lastDate": "2026-12-21",
       "bars": 790,
       "full": {
@@ -36399,7 +36399,7 @@
       "buyHoldLater": -0.2807580719248125
     },
     "TAVHL": {
-      "signature": "3b26c3e",
+      "signature": "d634dd30",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -36955,7 +36955,7 @@
       "buyHoldLater": 0.12900608278990977
     },
     "TCELL": {
-      "signature": "9e549bfe",
+      "signature": "a95f2f06",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -37368,7 +37368,7 @@
       "buyHoldLater": -0.0746191121463935
     },
     "TCKRC": {
-      "signature": "83ff10c5",
+      "signature": "7d3e20be",
       "lastDate": "2026-12-21",
       "bars": 584,
       "full": {
@@ -37638,7 +37638,7 @@
       "buyHoldLater": 0.17096075502379815
     },
     "THYAO": {
-      "signature": "47c260d7",
+      "signature": "ef0fae5e",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -38064,7 +38064,7 @@
       "buyHoldLater": 0.27481511999563546
     },
     "TKFEN": {
-      "signature": "21508364",
+      "signature": "f5511fc9",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -38503,7 +38503,7 @@
       "buyHoldLater": 0.540218505543913
     },
     "TOASO": {
-      "signature": "95128f80",
+      "signature": "eb1456bc",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -38994,7 +38994,7 @@
       "buyHoldLater": 0.556095990764587
     },
     "TRALT": {
-      "signature": "caa0ecc0",
+      "signature": "5112bb07",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -39537,7 +39537,7 @@
       "buyHoldLater": 0.420153726415081
     },
     "TRENJ": {
-      "signature": "24f36bf7",
+      "signature": "4cb9b1e6",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -40119,7 +40119,7 @@
       "buyHoldLater": 0.16144949830141408
     },
     "TRGYO": {
-      "signature": "68214b20",
+      "signature": "84dd1e56",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -40714,7 +40714,7 @@
       "buyHoldLater": 0.30912895090935355
     },
     "TRMET": {
-      "signature": "e435c9de",
+      "signature": "959ea47c",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -41348,7 +41348,7 @@
       "buyHoldLater": 0.2345062291044524
     },
     "TSKB": {
-      "signature": "e9386023",
+      "signature": "3dbc5b6b",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -41852,7 +41852,7 @@
       "buyHoldLater": -0.2536556647555198
     },
     "TTKOM": {
-      "signature": "78b300b2",
+      "signature": "9018ff91",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -42408,7 +42408,7 @@
       "buyHoldLater": -0.2479418111885342
     },
     "TTRAK": {
-      "signature": "aafdf10",
+      "signature": "b76b6ab5",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -42873,7 +42873,7 @@
       "buyHoldLater": -0.36812396711952444
     },
     "TUKAS": {
-      "signature": "fb8d8039",
+      "signature": "fa275fcc",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -43507,7 +43507,7 @@
       "buyHoldLater": -0.3142868109933977
     },
     "TUPRS": {
-      "signature": "7038a492",
+      "signature": "dd34e5aa",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -44089,7 +44089,7 @@
       "buyHoldLater": 1.610894832416569
     },
     "TURSG": {
-      "signature": "87c31544",
+      "signature": "a41efd78",
       "lastDate": "2026-12-21",
       "bars": 1253,
       "full": {
@@ -44489,7 +44489,7 @@
       "buyHoldLater": -0.3653971270251627
     },
     "ULKER": {
-      "signature": "9965c69b",
+      "signature": "49d96ee",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -44967,7 +44967,7 @@
       "buyHoldLater": -0.42785707780429116
     },
     "VAKBN": {
-      "signature": "40ab467f",
+      "signature": "5bdd9f21",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -45380,7 +45380,7 @@
       "buyHoldLater": 0.04937961159943183
     },
     "VESTL": {
-      "signature": "bd2618b9",
+      "signature": "9f762e03",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -45806,7 +45806,7 @@
       "buyHoldLater": -0.6530227482030362
     },
     "YKBNK": {
-      "signature": "176ecf7",
+      "signature": "743913a5",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
@@ -46362,7 +46362,7 @@
       "buyHoldLater": 0.13052630371441043
     },
     "ZOREN": {
-      "signature": "ad81516b",
+      "signature": "759bcdb5",
       "lastDate": "2026-12-21",
       "bars": 1252,
       "full": {
