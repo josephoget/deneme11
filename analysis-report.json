@@ -1,7 +1,7 @@
 {
   "version": "3.0.0",
-  "generatedAt": "2026-12-29T15:40:06.426Z",
-  "snapshotAt": "2026-12-29T15:36:29+00:00",
+  "generatedAt": "2026-12-29T15:55:53.503Z",
+  "snapshotAt": "2026-12-29T15:50:44+00:00",
   "costBps": 20,
   "stressCostBps": 40,
   "assumptions": [
@@ -28,7 +28,7 @@
   },
   "assets": {
     "AEFES": {
-      "signature": "bd63262f",
+      "signature": "5649ce34",
       "lastDate": "2026-12-29",
       "bars": 1254,
       "full": {
@@ -11217,7 +11217,7 @@
       "buyHoldLater": -0.6672579117933399
     },
     "CANTE": {
-      "signature": "e763a88c",
+      "signature": "efb33627",
       "lastDate": "2026-12-29",
       "bars": 1254,
       "full": {
@@ -11682,7 +11682,7 @@
       "buyHoldLater": -0.5113923097201822
     },
     "CCOLA": {
-      "signature": "c0417c6a",
+      "signature": "df605ffc",
       "lastDate": "2026-12-29",
       "bars": 1254,
       "full": {
@@ -14238,7 +14238,7 @@
       "buyHoldLater": 0.19837157418496343
     },
     "ECILC": {
-      "signature": "2c2736b9",
+      "signature": "9175eeed",
       "lastDate": "2026-12-29",
       "bars": 1253,
       "full": {
@@ -16654,7 +16654,7 @@
       "buyHoldLater": -0.09901346731823701
     },
     "ENERY": {
-      "signature": "46d43f30",
+      "signature": "46bcfa21",
       "lastDate": "2026-12-29",
       "bars": 842,
       "full": {
@@ -18280,7 +18280,7 @@
       "buyHoldLater": 0.0628312054928013
     },
     "EREGL": {
-      "signature": "83efb638",
+      "signature": "8b744a0c",
       "lastDate": "2026-12-29",
       "bars": 1254,
       "full": {
@@ -21623,7 +21623,7 @@
       "buyHoldLater": -0.181022181705083
     },
     "GUBRF": {
-      "signature": "6af13c35",
+      "signature": "d89a4453",
       "lastDate": "2026-12-29",
       "bars": 1253,
       "full": {
@@ -34422,7 +34422,7 @@
       "buyHoldLater": -0.6047093313373254
     },
     "SISE": {
-      "signature": "c5796abb",
+      "signature": "1c4edaa6",
       "lastDate": "2026-12-29",
       "bars": 1253,
       "full": {
@@ -38890,7 +38890,7 @@
       "buyHoldLater": 0.41996821704313203
     },
     "TRALT": {
-      "signature": "7c5a19f3",
+      "signature": "1c3a107b",
       "lastDate": "2026-12-29",
       "bars": 1253,
       "full": {
