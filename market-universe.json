@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T15:24:17+00:00",
+  "checkedAt": "2026-12-31T21:20:27+00:00",
   "sourceUrl": "https://kap.org.tr/tr/Endeksler",
   "groups": {
     "XU100": [
@@ -7,7 +7,6 @@
       "AGHOL",
       "AHGAZ",
       "AKBNK",
-      "AKCNS",
       "AKFYE",
       "AKSA",
       "AKSEN",
@@ -17,15 +16,15 @@
       "ANHYT",
       "ANSGR",
       "ARCLK",
+      "ARDYZ",
       "ASELS",
-      "ASTOR",
+      "ATATP",
       "AYGAZ",
       "BERA",
       "BIMAS",
       "BINHO",
       "BRSAN",
       "BRYAT",
-      "BTCIM",
       "CANTE",
       "CCOLA",
       "CIMSA",
@@ -34,8 +33,6 @@
       "DOAS",
       "DOHOL",
       "ECILC",
-      "ECZYT",
-      "EGEEN",
       "EGGUB",
       "EKGYO",
       "ENERY",
@@ -50,15 +47,14 @@
       "GLRMK",
       "GLYHO",
       "GRSEL",
+      "GSRAY",
       "GUBRF",
       "GWIND",
       "HALKB",
       "HEKTS",
       "ISCTR",
-      "ISDMR",
       "ISMEN",
       "KARSN",
-      "KATMR",
       "KCAER",
       "KCHOL",
       "KORDS",
@@ -69,16 +65,20 @@
       "MPARK",
       "OBAMS",
       "ODAS",
-      "OTKAR",
+      "ORZAX",
       "OYAKC",
       "PAHOL",
       "PETKM",
       "PGSUS",
       "RGYAS",
+      "RYGYO",
       "RYSAS",
       "SAHOL",
+      "SARKY",
       "SASA",
       "SISE",
+      "SKBNK",
+      "SMRTG",
       "SNGYO",
       "SOKM",
       "TABGD",
@@ -100,7 +100,7 @@
       "TURSG",
       "ULKER",
       "VAKBN",
-      "VESTL",
+      "YEOTK",
       "YKBNK",
       "ZOREN"
     ],
@@ -108,7 +108,6 @@
       "AEFES",
       "AKBNK",
       "ASELS",
-      "ASTOR",
       "BIMAS",
       "EKGYO",
       "ENKAI",
@@ -116,6 +115,7 @@
       "FROTO",
       "GARAN",
       "GUBRF",
+      "HALKB",
       "ISCTR",
       "KCHOL",
       "KRDMD",
@@ -153,10 +153,6 @@
     "AKBNK": {
       "name": "AKBANK T.A.Ş.",
       "kapId": "4028e4a240e8d1830140e905edcd0006"
-    },
-    "AKCNS": {
-      "name": "AKÇANSA ÇİMENTO SANAYİ VE TİCARET A.Ş.",
-      "kapId": "4028e4a140e8cfa00140e92b0c380016"
     },
     "AKFYE": {
       "name": "AKFEN YENİLENEBİLİR ENERJİ A.Ş.",
@@ -198,21 +194,21 @@
       "name": "ARÇELİK A.Ş.",
       "kapId": "4028e4a240e95dc90140ed55b43900cf"
     },
+    "ARDYZ": {
+      "name": "ARD GRUP BİLİŞİM TEKNOLOJİLERİ A.Ş.",
+      "kapId": "8acae2c46d7599a6016dde9d93aa2b52"
+    },
     "ASELS": {
       "name": "ASELSAN ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
       "kapId": "4028e4a1413b7ef401413bc2251e0047"
     },
-    "ASTOR": {
-      "name": "ASTOR ENERJİ A.Ş.",
-      "kapId": "8acae2c562329bd10164405fe6c17996"
+    "ATATP": {
+      "name": "ATP YAZILIM VE TEKNOLOJİ A.Ş.",
+      "kapId": "8acae2c4794d364801798f781baf0fad"
     },
     "AYGAZ": {
       "name": "AYGAZ A.Ş.",
       "kapId": "4028e4a140e95be70140ee03bd6000e0"
-    },
-    "BTCIM": {
-      "name": "BATIÇİM BATI ANADOLU SANAYİ VE TİCARET A.Ş.",
-      "kapId": "4028e4a140e95be70140ee07044700eb"
     },
     "BERA": {
       "name": "BERA HOLDİNG A.Ş.",
@@ -258,14 +254,6 @@
       "name": "DOĞUŞ OTOMOTİV SERVİS VE TİCARET A.Ş.",
       "kapId": "4028e4a240e8d16e0140e951bf04007b"
     },
-    "ECZYT": {
-      "name": "ECZACIBAŞI YATIRIM HOLDİNG ORTAKLIĞI A.Ş.",
-      "kapId": "4028e4a1415f4d9901416012a278321f"
-    },
-    "EGEEN": {
-      "name": "EGE ENDÜSTRİ VE TİCARET A.Ş.",
-      "kapId": "1DE05DAA8254073AE0530A4A622A2EBD"
-    },
     "EGGUB": {
       "name": "EGE GÜBRE SANAYİİ A.Ş.",
       "kapId": "4028e4a2422d9a78014304d729e3673d"
@@ -306,6 +294,10 @@
       "name": "FORD OTOMOTİV SANAYİ A.Ş.",
       "kapId": "4028e4a140f2ed71014106890fae0138"
     },
+    "GSRAY": {
+      "name": "GALATASARAY SPORTİF SINAİ VE TİCARİ YATIRIMLAR A.Ş.",
+      "kapId": "4028e4a14203278a0142095598f114ba"
+    },
     "GWIND": {
       "name": "GALATA WIND ENERJİ A.Ş.",
       "kapId": "8acae2c46d7599a6016dee0b5aec36b2"
@@ -338,10 +330,6 @@
       "name": "IC ENTERRA YENİLENEBİLİR ENERJİ A.Ş.",
       "kapId": "8acae2c48c3efabf018e64e77b5d3e77"
     },
-    "ISDMR": {
-      "name": "İSKENDERUN DEMİR VE ÇELİK A.Ş.",
-      "kapId": "4028e4a2416e696c01416ee8eb7b3770"
-    },
     "ISMEN": {
       "name": "İŞ YATIRIM MENKUL DEĞERLER A.Ş.",
       "kapId": "4028e4a140f275530140f277aa100008"
@@ -353,10 +341,6 @@
     "KARSN": {
       "name": "KARSAN OTOMOTİV SANAYİİ VE TİCARET A.Ş.",
       "kapId": "4028e4a140f275530140f2e357a501f7"
-    },
-    "KATMR": {
-      "name": "KATMERCİLER ARAÇ ÜSTÜ EKİPMAN SANAYİ VE TİCARET A.Ş.",
-      "kapId": "4028e4a14184e9cf01419c001e945a74"
     },
     "TCKRC": {
       "name": "KIRAÇ GALVANİZ TELEKOMİNİKASYON METAL MAKİNE İNŞAAT ELEKTRİK SANAYİ VE TİCARET A.Ş.",
@@ -398,9 +382,9 @@
       "name": "ODAŞ ELEKTRİK ÜRETİM SANAYİ TİCARET A.Ş.",
       "kapId": "4028e4a2416e696c01416edd70713183"
     },
-    "OTKAR": {
-      "name": "OTOKAR OTOMOTİV VE SAVUNMA SANAYİ A.Ş.",
-      "kapId": "4028e4a140ee35c70140ee4316b3001d"
+    "ORZAX": {
+      "name": "ORZAKS İLAÇ VE KİMYA SANAYİ TİCARET A.Ş.",
+      "kapId": "8acae2c59ee1b2d8019eff10c40c0dd5"
     },
     "OYAKC": {
       "name": "OYAK ÇİMENTO FABRİKALARI A.Ş.",
@@ -418,6 +402,10 @@
       "name": "PETKİM PETROKİMYA HOLDİNG A.Ş.",
       "kapId": "4028e4a240f2ef470141165c566a03e4"
     },
+    "RYGYO": {
+      "name": "REYSAŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
+      "kapId": "4028e4a140ee847b0140f20278c00023"
+    },
     "RYSAS": {
       "name": "REYSAŞ TAŞIMACILIK VE LOJİSTİK TİCARET A.Ş.",
       "kapId": "4028e4a140ee847b0140f203980d0030"
@@ -426,6 +414,10 @@
       "name": "RÖNESANS GAYRİMENKUL YATIRIM A.Ş.",
       "kapId": "4028e4a241b612d80141d9a52e2a2727"
     },
+    "SARKY": {
+      "name": "SARKUYSAN ELEKTROLİTİK BAKIR SANAYİ VE TİCARET A.Ş.",
+      "kapId": "4028e4a140f2ed7101410294f924012d"
+    },
     "SASA": {
       "name": "SASA POLYESTER SANAYİ A.Ş.",
       "kapId": "4028e4a240ee866c0140f20abd9500cc"
@@ -433,6 +425,14 @@
     "SNGYO": {
       "name": "SİNPAŞ GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş.",
       "kapId": "4028e4a14184e9cf01419c0168dd5a87"
+    },
+    "SMRTG": {
+      "name": "SMART GÜNEŞ ENERJİSİ TEKNOLOJİLERİ ARAŞTIRMA GELİŞTİRME ÜRETİM SANAYİ VE TİCARET A.Ş.",
+      "kapId": "8acae2c47d3bee4e017f49ce882e7b01"
+    },
+    "SKBNK": {
+      "name": "ŞEKERBANK T.A.Ş.",
+      "kapId": "4028e4a240f2ef4c01412adc8fba04ee"
     },
     "SOKM": {
       "name": "ŞOK MARKETLER TİCARET A.Ş.",
@@ -526,13 +526,13 @@
       "name": "ÜLKER BİSKÜVİ SANAYİ A.Ş.",
       "kapId": "4028e4a14184e9c901419801438a422b"
     },
-    "VESTL": {
-      "name": "VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş.",
-      "kapId": "4028e4a140f2ed7201412c2000c507db"
-    },
     "YKBNK": {
       "name": "YAPI VE KREDİ BANKASI A.Ş.",
       "kapId": "4028e4a240f2ef4c01412ae6d6630538"
+    },
+    "YEOTK": {
+      "name": "YEO TEKNOLOJİ ENERJİ VE ENDÜSTRİ A.Ş.",
+      "kapId": "4028e4a140f2ed7101413af3da8c0440"
     },
     "ZOREN": {
       "name": "ZORLU ENERJİ ELEKTRİK ÜRETİM A.Ş.",
@@ -540,7 +540,27 @@
     }
   },
   "changes": {
-    "removed": [],
-    "added": []
+    "removed": [
+      "AKCNS",
+      "ASTOR",
+      "BTCIM",
+      "ECZYT",
+      "EGEEN",
+      "ISDMR",
+      "KATMR",
+      "OTKAR",
+      "VESTL"
+    ],
+    "added": [
+      "ARDYZ",
+      "ATATP",
+      "GSRAY",
+      "ORZAX",
+      "RYGYO",
+      "SARKY",
+      "SKBNK",
+      "SMRTG",
+      "YEOTK"
+    ]
   }
 }
