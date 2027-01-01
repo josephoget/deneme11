@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-31T21:20:27+00:00",
+  "checkedAt": "2027-01-01T15:34:04+00:00",
   "sourceUrl": "https://kap.org.tr/tr/Endeksler",
   "groups": {
     "XU100": [
@@ -540,27 +540,7 @@
     }
   },
   "changes": {
-    "removed": [
-      "AKCNS",
-      "ASTOR",
-      "BTCIM",
-      "ECZYT",
-      "EGEEN",
-      "ISDMR",
-      "KATMR",
-      "OTKAR",
-      "VESTL"
-    ],
-    "added": [
-      "ARDYZ",
-      "ATATP",
-      "GSRAY",
-      "ORZAX",
-      "RYGYO",
-      "SARKY",
-      "SKBNK",
-      "SMRTG",
-      "YEOTK"
-    ]
+    "removed": [],
+    "added": []
   }
 }

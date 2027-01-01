@@ -1,7 +1,7 @@
 {
   "version": "3.0.0",
-  "generatedAt": "2026-12-31T21:24:07.635Z",
-  "snapshotAt": "2026-12-31T21:20:27+00:00",
+  "generatedAt": "2027-01-01T15:37:35.122Z",
+  "snapshotAt": "2027-01-01T15:34:05+00:00",
   "costBps": 20,
   "stressCostBps": 40,
   "assumptions": [
@@ -17,14 +17,14 @@
   "summary": {
     "count": 2590,
     "winRate": 0.47413127413127415,
-    "meanReturn": 0.006599045745987759,
-    "profitFactor": 1.2075970518852477
+    "meanReturn": 0.006599045703781356,
+    "profitFactor": 1.20759705046272
   },
   "laterSummary": {
     "count": 719,
     "winRate": 0.4422809457579972,
-    "meanReturn": -0.001065566497706069,
-    "profitFactor": 0.9652150320611776
+    "meanReturn": -0.0010655666497430467,
+    "profitFactor": 0.9652150271573541
   },
   "assets": {
     "AEFES": {
@@ -1062,7 +1062,7 @@
       "buyHoldLater": -0.10340664465461602
     },
     "AHGAZ": {
-      "signature": "b8608c93",
+      "signature": "53d578e9",
       "lastDate": "2026-12-31",
       "bars": 1005,
       "full": {
@@ -1323,17 +1323,17 @@
             "target": 57.13916466408716,
             "setup": "DİRENÇ KIRILIMI",
             "exitDate": "2026-12-31",
-            "exit": 51.8,
+            "exit": 51.799999,
             "reason": "period-end",
-            "netReturn": 0.03186427145708581
+            "netReturn": 0.03186425153692607
           }
         ],
         "skipped": 11,
         "count": 20,
         "winRate": 0.45,
-        "meanReturn": 0.007586268356857046,
-        "profitFactor": 1.3357613053473703,
-        "compoundedReturn": 0.11617139873205717,
+        "meanReturn": 0.007586267360849058,
+        "profitFactor": 1.335761261264967,
+        "compoundedReturn": 0.11617137718434667,
         "closedTradeDrawdown": 0.13674070258955773,
         "startDate": "2023-03-23",
         "endDate": "2026-12-31"
@@ -1427,29 +1427,29 @@
             "target": 57.13916466408716,
             "setup": "DİRENÇ KIRILIMI",
             "exitDate": "2026-12-31",
-            "exit": 51.8,
+            "exit": 51.799999,
             "reason": "period-end",
-            "netReturn": 0.03186427145708581
+            "netReturn": 0.03186425153692607
           }
         ],
         "skipped": 4,
         "count": 7,
         "winRate": 0.5714285714285714,
-        "meanReturn": 0.01262238029939801,
-        "profitFactor": 1.907518512200739,
-        "compoundedReturn": 0.08355237205451704,
+        "meanReturn": 0.012622377453660905,
+        "profitFactor": 1.9075183075991469,
+        "compoundedReturn": 0.08355235113651749,
         "closedTradeDrawdown": 0.050513457450256705,
         "startDate": "2025-10-21",
         "endDate": "2026-12-31"
       },
       "stress": {
         "count": 6,
-        "meanReturn": 0.018371482416029743
+        "meanReturn": 0.01837147910925685
       },
-      "buyHoldLater": 1.0820505040679493
+      "buyHoldLater": 1.0820504638739243
     },
     "AKBNK": {
-      "signature": "4892cd8a",
+      "signature": "bb4cc941",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -1976,7 +1976,7 @@
         "count": 5,
         "meanReturn": 0.02292822642124388
       },
-      "buyHoldLater": -0.10049868011608964
+      "buyHoldLater": -0.10049869484993601
     },
     "AKFYE": {
       "signature": "57fc6a9d",
@@ -3400,7 +3400,7 @@
       "buyHoldLater": 1.0750166333998665
     },
     "ALARK": {
-      "signature": "ea00a054",
+      "signature": "19f46222",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -3888,7 +3888,7 @@
         "count": 7,
         "meanReturn": -0.0705696108882213
       },
-      "buyHoldLater": 0.28714877936434835
+      "buyHoldLater": 0.2871487440031182
     },
     "ALBRK": {
       "signature": "3d622e61",
@@ -4600,7 +4600,7 @@
       "buyHoldLater": -0.11407710894001466
     },
     "ANHYT": {
-      "signature": "a5c088b3",
+      "signature": "510ab854",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -5069,17 +5069,17 @@
             "target": 88.23039511301667,
             "setup": "ERKEN MOMENTUM DÖNÜŞÜ",
             "exitDate": "2026-12-31",
-            "exit": 85.8,
+            "exit": 85.800003,
             "reason": "period-end",
-            "netReturn": 0.04280034360391882
+            "netReturn": 0.04280038006546927
           }
         ],
         "skipped": 10,
         "count": 36,
         "winRate": 0.3055555555555556,
-        "meanReturn": -0.018073413271502702,
-        "profitFactor": 0.5973452039416236,
-        "compoundedReturn": -0.539467609702216,
+        "meanReturn": -0.018073412258681854,
+        "profitFactor": 0.5973452265061036,
+        "compoundedReturn": -0.5394675935996849,
         "closedTradeDrawdown": 0.5801029730991178,
         "startDate": "2022-03-24",
         "endDate": "2026-12-31"
@@ -5212,17 +5212,17 @@
             "target": 88.23039511301667,
             "setup": "ERKEN MOMENTUM DÖNÜŞÜ",
             "exitDate": "2026-12-31",
-            "exit": 85.8,
+            "exit": 85.800003,
             "reason": "period-end",
-            "netReturn": 0.04280034360391882
+            "netReturn": 0.04280038006546927
           }
         ],
         "skipped": 4,
         "count": 10,
         "winRate": 0.3,
-        "meanReturn": -0.017443286272584502,
-        "profitFactor": 0.5215695940414393,
-        "compoundedReturn": -0.17638518198705522,
+        "meanReturn": -0.017443282626429458,
+        "profitFactor": 0.5215696940473333,
+        "compoundedReturn": -0.17638515318933434,
         "closedTradeDrawdown": 0.24905735040367538,
         "startDate": "2025-07-08",
         "endDate": "2026-12-31"
@@ -5231,10 +5231,10 @@
         "count": 8,
         "meanReturn": -0.02642418961897461
       },
-      "buyHoldLater": 0.12296303910468076
+      "buyHoldLater": 0.12296307836912268
     },
     "ANSGR": {
-      "signature": "6b8c089e",
+      "signature": "44892960",
       "lastDate": "2026-12-31",
       "bars": 1254,
       "full": {
@@ -5612,17 +5612,17 @@
             "target": 23.66661280683877,
             "setup": "ERKEN MOMENTUM DÖNÜŞÜ",
             "exitDate": "2026-12-31",
-            "exit": 23.06,
+            "exit": 23.059999,
             "reason": "period-end",
-            "netReturn": 0.07126600002380812
+            "netReturn": 0.07126595356821408
           }
         ],
         "skipped": 9,
         "count": 29,
         "winRate": 0.6896551724137931,
-        "meanReturn": 0.03448376636206125,
-        "profitFactor": 2.7638681385769486,
-        "compoundedReturn": 1.4382671989543807,
+        "meanReturn": 0.03448376476014421,
+        "profitFactor": 2.763868056637801,
+        "compoundedReturn": 1.4382670932185961,
         "closedTradeDrawdown": 0.16240018213094265,
         "startDate": "2022-03-24",
         "endDate": "2026-12-31"
@@ -5703,29 +5703,29 @@
             "target": 23.66661280683877,
             "setup": "ERKEN MOMENTUM DÖNÜŞÜ",
             "exitDate": "2026-12-31",
-            "exit": 23.06,
+            "exit": 23.059999,
             "reason": "period-end",
-            "netReturn": 0.07126600002380812
+            "netReturn": 0.07126595356821408
           }
         ],
         "skipped": 3,
         "count": 6,
         "winRate": 0.6666666666666666,
-        "meanReturn": 0.038179247719161535,
-        "profitFactor": 5.881902682650497,
-        "compoundedReturn": 0.244040264548133,
+        "meanReturn": 0.03817923997656253,
+        "profitFactor": 5.881901692620124,
+        "compoundedReturn": 0.2440402106001598,
         "closedTradeDrawdown": 0.03297130705441198,
         "startDate": "2025-07-07",
         "endDate": "2026-12-31"
       },
       "stress": {
         "count": 5,
-        "meanReturn": 0.0431864699708107
+        "meanReturn": 0.04318646071678249
       },
-      "buyHoldLater": 0.02707412582898039
+      "buyHoldLater": 0.027074081289772733
     },
     "ARCLK": {
-      "signature": "89731d4b",
+      "signature": "d75830e8",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -6109,10 +6109,10 @@
         "count": 4,
         "meanReturn": -0.012501559837650084
       },
-      "buyHoldLater": -0.5219487552860105
+      "buyHoldLater": -0.521948747142037
     },
     "ARDYZ": {
-      "signature": "a54cc854",
+      "signature": "76cad34b",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -6503,18 +6503,18 @@
             "target": 67.04120248544511,
             "setup": "HACİMLİ TOPARLANMA",
             "exitDate": "2026-12-31",
-            "exit": 52.6,
+            "exit": 52.599998,
             "reason": "period-end",
-            "netReturn": -0.011509057356984265
+            "netReturn": -0.011509094942191211
           }
         ],
         "skipped": 10,
         "count": 30,
         "winRate": 0.43333333333333335,
-        "meanReturn": 0.0059657175725593,
-        "profitFactor": 1.163794052259416,
-        "compoundedReturn": 0.048562542379191775,
-        "closedTradeDrawdown": 0.38401233155411874,
+        "meanReturn": 0.005965716319719068,
+        "profitFactor": 1.1637940122274195,
+        "compoundedReturn": 0.04856250250989347,
+        "closedTradeDrawdown": 0.3840123549757032,
         "startDate": "2022-03-24",
         "endDate": "2026-12-31"
       },
@@ -6646,26 +6646,26 @@
             "target": 67.04120248544511,
             "setup": "HACİMLİ TOPARLANMA",
             "exitDate": "2026-12-31",
-            "exit": 52.6,
+            "exit": 52.599998,
             "reason": "period-end",
-            "netReturn": -0.011509057356984265
+            "netReturn": -0.011509094942191211
           }
         ],
         "skipped": 6,
         "count": 10,
         "winRate": 0.3,
-        "meanReturn": -0.016426667656186743,
-        "profitFactor": 0.5760045403261542,
-        "compoundedReturn": -0.17288158270408216,
-        "closedTradeDrawdown": 0.19881670306878552,
+        "meanReturn": -0.01642667141470744,
+        "profitFactor": 0.5760044844463925,
+        "compoundedReturn": -0.1728816141534516,
+        "closedTradeDrawdown": 0.19881673353202878,
         "startDate": "2025-07-08",
         "endDate": "2026-12-31"
       },
       "stress": {
         "count": 8,
-        "meanReturn": -0.011462410492123792
+        "meanReturn": -0.011462415171519413
       },
-      "buyHoldLater": 0.8447190126788677
+      "buyHoldLater": 0.8447189425374604
     },
     "ASELS": {
       "signature": "889d2403",
@@ -7250,7 +7250,7 @@
       "buyHoldLater": 1.660054100622638
     },
     "ATATP": {
-      "signature": "64abd0d8",
+      "signature": "a9399b3d",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -7907,7 +7907,7 @@
         "count": 10,
         "meanReturn": 0.02744931725204818
       },
-      "buyHoldLater": 1.3208186037563427
+      "buyHoldLater": 1.3208185317557657
     },
     "AYGAZ": {
       "signature": "34b7d5b4",
@@ -11942,7 +11942,7 @@
       "buyHoldLater": 0.5278569075441351
     },
     "CIMSA": {
-      "signature": "19abaa7c",
+      "signature": "95c55422",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -12313,7 +12313,7 @@
         "count": 2,
         "meanReturn": -0.06210956121712219
       },
-      "buyHoldLater": -0.24741750174091293
+      "buyHoldLater": -0.24741752113736903
     },
     "CVKMD": {
       "signature": "ff3960fb",
@@ -12703,7 +12703,7 @@
       "buyHoldLater": -0.31788544123873475
     },
     "CWENE": {
-      "signature": "20787710",
+      "signature": "53342b6d",
       "lastDate": "2026-12-31",
       "bars": 915,
       "full": {
@@ -13048,10 +13048,10 @@
         "count": 8,
         "meanReturn": -0.08136725304817546
       },
-      "buyHoldLater": -0.360562874251497
+      "buyHoldLater": -0.3605629140918164
     },
     "DOAS": {
-      "signature": "77e69c18",
+      "signature": "753f773f",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -13513,10 +13513,10 @@
         "count": 4,
         "meanReturn": -0.03231161557419271
       },
-      "buyHoldLater": -0.4243411482120505
+      "buyHoldLater": -0.4243411313305593
     },
     "DOHOL": {
-      "signature": "f1a8760c",
+      "signature": "c2eec7e2",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -13939,10 +13939,10 @@
         "count": 3,
         "meanReturn": 0.02989430321446866
       },
-      "buyHoldLater": 0.23904682544296496
+      "buyHoldLater": 0.23904676097642907
     },
     "ECILC": {
-      "signature": "e190317b",
+      "signature": "afee0e8e",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -14443,10 +14443,10 @@
         "count": 6,
         "meanReturn": 0.028616978075973614
       },
-      "buyHoldLater": -0.0000167734604763492
+      "buyHoldLater": -0.000016795544911629712
     },
     "EGGUB": {
-      "signature": "c3c7adc7",
+      "signature": "85bd3b83",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -14986,7 +14986,7 @@
         "count": 3,
         "meanReturn": 0.024482116280929184
       },
-      "buyHoldLater": -0.2574582059790157
+      "buyHoldLater": -0.2574582258198117
     },
     "EKGYO": {
       "signature": "dcee5b02",
@@ -15428,7 +15428,7 @@
       "buyHoldLater": -0.14146766667603794
     },
     "ENERY": {
-      "signature": "6a4bac5f",
+      "signature": "3a29dfe4",
       "lastDate": "2026-12-31",
       "bars": 844,
       "full": {
@@ -16371,7 +16371,7 @@
       "buyHoldLater": 0.8881276555530029
     },
     "ENKAI": {
-      "signature": "96bb4501",
+      "signature": "aba1760e",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -16742,7 +16742,7 @@
         "count": 2,
         "meanReturn": -0.019330897520775603
       },
-      "buyHoldLater": 0.27220533643403755
+      "buyHoldLater": 0.27220529014397066
     },
     "ENTRA": {
       "signature": "91d1a2d4",
@@ -17958,7 +17958,7 @@
       "buyHoldLater": -0.7118216899534264
     },
     "FENER": {
-      "signature": "e2491b04",
+      "signature": "1496f5d1",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -19158,7 +19158,7 @@
       "buyHoldLater": 0.030102918006017276
     },
     "GLRMK": {
-      "signature": "bf667063",
+      "signature": "49fc79b2",
       "lastDate": "2026-12-31",
       "bars": 491,
       "full": {
@@ -19276,17 +19276,17 @@
             "target": 132.88619990588836,
             "setup": "EĞİK DİRENÇ KIRILIMI",
             "exitDate": "2026-12-31",
-            "exit": 126.1,
+            "exit": 126.099998,
             "reason": "period-end",
-            "netReturn": 0.056321317693730055
+            "netReturn": 0.056321300940021635
           }
         ],
         "skipped": 4,
         "count": 9,
         "winRate": 0.4444444444444444,
-        "meanReturn": 0.0006274471833300272,
-        "profitFactor": 1.022565420137129,
-        "compoundedReturn": -0.01179757086348876,
+        "meanReturn": 0.0006274453218068694,
+        "profitFactor": 1.0225653531895782,
+        "compoundedReturn": -0.011797586536802407,
         "closedTradeDrawdown": 0.13571486296740054,
         "startDate": "2025-04-14",
         "endDate": "2026-12-31"
@@ -19315,26 +19315,26 @@
             "target": 132.88619990588836,
             "setup": "EĞİK DİRENÇ KIRILIMI",
             "exitDate": "2026-12-31",
-            "exit": 126.1,
+            "exit": 126.099998,
             "reason": "period-end",
-            "netReturn": 0.056321317693730055
+            "netReturn": 0.056321300940021635
           }
         ],
         "skipped": 0,
         "count": 2,
         "winRate": 0.5,
-        "meanReturn": -0.011931121806078915,
-        "profitFactor": 0.7024047919108125,
-        "compoundedReturn": -0.028378287442281436,
+        "meanReturn": -0.011931130182933125,
+        "profitFactor": 0.7024045829688779,
+        "compoundedReturn": -0.028378302852617887,
         "closedTradeDrawdown": 0.08018356130588788,
         "startDate": "2026-06-05",
         "endDate": "2026-12-31"
       },
       "stress": {
         "count": 1,
-        "meanReturn": 0.05210443245834395
+        "meanReturn": 0.05210441577151714
       },
-      "buyHoldLater": -0.2777653184598319
+      "buyHoldLater": -0.2777653299147832
     },
     "GLYHO": {
       "signature": "bef12b7b",
@@ -21353,7 +21353,7 @@
       "buyHoldLater": 0.17953870229983915
     },
     "GWIND": {
-      "signature": "8a6f9be7",
+      "signature": "353af8bc",
       "lastDate": "2026-12-31",
       "bars": 1252,
       "full": {
@@ -21854,7 +21854,7 @@
         "count": 6,
         "meanReturn": -0.05085483830139498
       },
-      "buyHoldLater": -0.2870723707915822
+      "buyHoldLater": -0.2870724126055194
     },
     "HALKB": {
       "signature": "b5045bb4",
@@ -22839,7 +22839,7 @@
       "buyHoldLater": -0.4956113414197246
     },
     "ISCTR": {
-      "signature": "3b355821",
+      "signature": "bae43321",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -25011,7 +25011,7 @@
       "buyHoldLater": -0.30071668917705663
     },
     "KCHOL": {
-      "signature": "65501439",
+      "signature": "427623d3",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -25499,7 +25499,7 @@
         "count": 4,
         "meanReturn": 0.008916406777048552
       },
-      "buyHoldLater": 0.19893412911126807
+      "buyHoldLater": 0.19893410984612414
     },
     "KORDS": {
       "signature": "452851fc",
@@ -25941,7 +25941,7 @@
       "buyHoldLater": -0.2397387062682641
     },
     "KRDMD": {
-      "signature": "2da01a41",
+      "signature": "b6c4033b",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -26598,7 +26598,7 @@
         "count": 8,
         "meanReturn": 0.028132833796147033
       },
-      "buyHoldLater": 0.34335870027989435
+      "buyHoldLater": 0.34335861950065816
     },
     "LMKDC": {
       "signature": "462798ec",
@@ -28832,7 +28832,7 @@
       "buyHoldLater": -0.2756305570676828
     },
     "ORZAX": {
-      "signature": "e8a0d5af",
+      "signature": "3f230342",
       "lastDate": "2026-12-31",
       "bars": 126,
       "full": {
@@ -28859,17 +28859,17 @@
             "target": 74.03431219313156,
             "setup": "TREND DEVAMI",
             "exitDate": "2026-12-31",
-            "exit": 67.1,
+            "exit": 67.099998,
             "reason": "period-end",
-            "netReturn": 0.03136007151948572
+            "netReturn": 0.03136004077850019
           }
         ],
         "skipped": 0,
         "count": 2,
         "winRate": 0.5,
-        "meanReturn": -0.035699037113556153,
-        "profitFactor": 0.30518331458432285,
-        "compoundedReturn": -0.07462057702693536,
+        "meanReturn": -0.03569905248404892,
+        "profitFactor": 0.30518301542569837,
+        "compoundedReturn": -0.07462060460903419,
         "closedTradeDrawdown": 0.10275814574659803,
         "startDate": "2026-09-29",
         "endDate": "2026-12-31"
@@ -28898,26 +28898,26 @@
             "target": 74.03431219313156,
             "setup": "TREND DEVAMI",
             "exitDate": "2026-12-31",
-            "exit": 67.1,
+            "exit": 67.099998,
             "reason": "period-end",
-            "netReturn": 0.03136007151948572
+            "netReturn": 0.03136004077850019
           }
         ],
         "skipped": 0,
         "count": 2,
         "winRate": 0.5,
-        "meanReturn": -0.035699037113556153,
-        "profitFactor": 0.30518331458432285,
-        "compoundedReturn": -0.07462057702693536,
+        "meanReturn": -0.03569905248404892,
+        "profitFactor": 0.30518301542569837,
+        "compoundedReturn": -0.07462060460903419,
         "closedTradeDrawdown": 0.10275814574659803,
         "startDate": "2026-11-10",
         "endDate": "2026-12-31"
       },
       "stress": {
         "count": 2,
-        "meanReturn": -0.039548572690232875
+        "meanReturn": -0.03954858799936595
       },
-      "buyHoldLater": -0.023635666068138717
+      "buyHoldLater": -0.023635695169907156
     },
     "OYAKC": {
       "signature": "8f439ed2",
@@ -30055,7 +30055,7 @@
       "buyHoldLater": -0.08038206309841511
     },
     "PGSUS": {
-      "signature": "5275aa7a",
+      "signature": "e14283eb",
       "lastDate": "2026-12-31",
       "bars": 1254,
       "full": {
@@ -30426,10 +30426,10 @@
         "count": 4,
         "meanReturn": -0.031007918208175667
       },
-      "buyHoldLater": -0.3466034245272688
+      "buyHoldLater": -0.3466034475341905
     },
     "RGYAS": {
-      "signature": "c3b69270",
+      "signature": "b47c89c3",
       "lastDate": "2026-12-31",
       "bars": 670,
       "full": {
@@ -30644,10 +30644,10 @@
         "count": 2,
         "meanReturn": -0.0745554367054106
       },
-      "buyHoldLater": -0.017105600710803914
+      "buyHoldLater": -0.01710563817818911
     },
     "RYGYO": {
-      "signature": "bfe4a279",
+      "signature": "9aa71be1",
       "lastDate": "2026-12-31",
       "bars": 1254,
       "full": {
@@ -31070,7 +31070,7 @@
         "count": 5,
         "meanReturn": -0.05749772081022211
       },
-      "buyHoldLater": 1.1711473474895784
+      "buyHoldLater": 1.1711473005965471
     },
     "RYSAS": {
       "signature": "8b543eb",
@@ -31707,7 +31707,7 @@
       "buyHoldLater": 0.4459869595187804
     },
     "SAHOL": {
-      "signature": "8c600def",
+      "signature": "7f4e9c34",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -32169,12 +32169,12 @@
         "count": 5,
         "meanReturn": 0.027752419950658115
       },
-      "buyHoldLater": -0.1289093761362622
+      "buyHoldLater": -0.12890940944756724
     },
     "SARKY": {
-      "signature": "9d92b8e6",
-      "lastDate": "2026-12-30",
-      "bars": 1253,
+      "signature": "605eb762",
+      "lastDate": "2026-12-31",
+      "bars": 1254,
       "full": {
         "trades": [
           {
@@ -32628,7 +32628,7 @@
         "compoundedReturn": -0.08250519122187594,
         "closedTradeDrawdown": 0.2770256000383884,
         "startDate": "2022-03-24",
-        "endDate": "2026-12-30"
+        "endDate": "2026-12-31"
       },
       "later": {
         "trades": [
@@ -32784,16 +32784,16 @@
         "compoundedReturn": -0.032237216338824815,
         "closedTradeDrawdown": 0.22610767381604324,
         "startDate": "2025-07-07",
-        "endDate": "2026-12-30"
+        "endDate": "2026-12-31"
       },
       "stress": {
         "count": 6,
         "meanReturn": -0.017423640296038195
       },
-      "buyHoldLater": 0.24900717922040716
+      "buyHoldLater": 0.3731554831790622
     },
     "SASA": {
-      "signature": "b910fc51",
+      "signature": "6dcff801",
       "lastDate": "2026-12-31",
       "bars": 1254,
       "full": {
@@ -33193,7 +33193,7 @@
       "buyHoldLater": -0.5662545875989955
     },
     "SISE": {
-      "signature": "13887c98",
+      "signature": "466318b8",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -33668,7 +33668,7 @@
         "count": 4,
         "meanReturn": -0.01682225913175145
       },
-      "buyHoldLater": -0.05620213908834015
+      "buyHoldLater": -0.05620208171460994
     },
     "SKBNK": {
       "signature": "1f448882",
@@ -36630,7 +36630,7 @@
       "buyHoldLater": 0.0863829995962706
     },
     "TCELL": {
-      "signature": "a9cd577f",
+      "signature": "7066b300",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -37027,10 +37027,10 @@
         "count": 0,
         "meanReturn": null
       },
-      "buyHoldLater": -0.11048010362254213
+      "buyHoldLater": -0.11048013541003099
     },
     "TCKRC": {
-      "signature": "9dfcf444",
+      "signature": "935b4a1",
       "lastDate": "2026-12-31",
       "bars": 592,
       "full": {
@@ -37297,10 +37297,10 @@
         "count": 1,
         "meanReturn": 0.1774016248156467
       },
-      "buyHoldLater": 0.18574830077830495
+      "buyHoldLater": 0.18574833163038562
     },
     "THYAO": {
-      "signature": "9164e464",
+      "signature": "df980643",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -37726,7 +37726,7 @@
       "buyHoldLater": 0.21714652400350287
     },
     "TKFEN": {
-      "signature": "277219bd",
+      "signature": "76a79f4f",
       "lastDate": "2026-12-31",
       "bars": 1254,
       "full": {
@@ -38162,10 +38162,10 @@
         "count": 5,
         "meanReturn": 0.011040017391368107
       },
-      "buyHoldLater": 0.6172437031316755
+      "buyHoldLater": 0.6172436754391464
     },
     "TOASO": {
-      "signature": "36d20d93",
+      "signature": "60ec4a6d",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -38669,7 +38669,7 @@
       "buyHoldLater": 0.4632444670117961
     },
     "TRALT": {
-      "signature": "3009688b",
+      "signature": "995b9601",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -39212,7 +39212,7 @@
       "buyHoldLater": 0.4468587741460599
     },
     "TRENJ": {
-      "signature": "63122af3",
+      "signature": "84eb1571",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -39791,10 +39791,10 @@
         "count": 5,
         "meanReturn": -0.018005035948247892
       },
-      "buyHoldLater": 0.23695026914783468
+      "buyHoldLater": 0.23695030308336995
     },
     "TRGYO": {
-      "signature": "2c102d08",
+      "signature": "aa3ebe47",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -40237,17 +40237,17 @@
             "target": 94.5,
             "setup": "HACİMLİ TOPARLANMA",
             "exitDate": "2026-12-31",
-            "exit": 86.55,
+            "exit": 86.550003,
             "reason": "period-end",
-            "netReturn": 0.026243940690048317
+            "netReturn": 0.026243976261762114
           }
         ],
         "skipped": 9,
         "count": 34,
         "winRate": 0.4411764705882353,
-        "meanReturn": 0.00012499200698063199,
-        "profitFactor": 1.005007051249371,
-        "compoundedReturn": -0.06491844184625128,
+        "meanReturn": 0.0001249930532075084,
+        "profitFactor": 1.0050070931601436,
+        "compoundedReturn": -0.06491840943441207,
         "closedTradeDrawdown": 0.26908015097925975,
         "startDate": "2022-03-24",
         "endDate": "2026-12-31"
@@ -40393,29 +40393,29 @@
             "target": 94.5,
             "setup": "HACİMLİ TOPARLANMA",
             "exitDate": "2026-12-31",
-            "exit": 86.55,
+            "exit": 86.550003,
             "reason": "period-end",
-            "netReturn": 0.026243940690048317
+            "netReturn": 0.026243976261762114
           }
         ],
         "skipped": 2,
         "count": 11,
         "winRate": 0.5454545454545454,
-        "meanReturn": 0.0016086084259980613,
-        "profitFactor": 1.1020259525175673,
-        "compoundedReturn": 0.006759560303321477,
+        "meanReturn": 0.0016086116597902247,
+        "profitFactor": 1.102026157620761,
+        "compoundedReturn": 0.006759595199666846,
         "closedTradeDrawdown": 0.0879711097066207,
         "startDate": "2025-07-08",
         "endDate": "2026-12-31"
       },
       "stress": {
         "count": 10,
-        "meanReturn": 0.0032273261525945563
+        "meanReturn": 0.0032273296955655393
       },
-      "buyHoldLater": 0.25662527013432346
+      "buyHoldLater": 0.2566253136915255
     },
     "TRMET": {
-      "signature": "cca0968b",
+      "signature": "9f9ea830",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -41020,7 +41020,7 @@
         "count": 4,
         "meanReturn": 0.04708398930596966
       },
-      "buyHoldLater": 0.3202036030842763
+      "buyHoldLater": 0.3202035784306143
     },
     "TSKB": {
       "signature": "4d1391f5",
@@ -41553,7 +41553,7 @@
       "buyHoldLater": -0.3044120575554229
     },
     "TTKOM": {
-      "signature": "650e8b88",
+      "signature": "10e3acad",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -42093,7 +42093,7 @@
         "count": 4,
         "meanReturn": -0.010836556253862678
       },
-      "buyHoldLater": -0.2679941070193552
+      "buyHoldLater": -0.2679940898763601
     },
     "TTRAK": {
       "signature": "f4e5e36e",
@@ -44190,7 +44190,7 @@
       "buyHoldLater": -0.3311122852334546
     },
     "ULKER": {
-      "signature": "712de51a",
+      "signature": "9d97d0a",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -44665,10 +44665,10 @@
         "count": 4,
         "meanReturn": -0.0389039936263999
       },
-      "buyHoldLater": -0.39122502658234914
+      "buyHoldLater": -0.3912250079653776
     },
     "VAKBN": {
-      "signature": "2f5d44ae",
+      "signature": "e40b9a2f",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -45107,7 +45107,7 @@
       "buyHoldLater": 0.007657163389869437
     },
     "YEOTK": {
-      "signature": "2e19bc6",
+      "signature": "d7dbca43",
       "lastDate": "2026-12-31",
       "bars": 1254,
       "full": {
@@ -45556,10 +45556,10 @@
         "count": 4,
         "meanReturn": 0.0775890216457936
       },
-      "buyHoldLater": 0.6489277872796824
+      "buyHoldLater": 0.6489278488527885
     },
     "YKBNK": {
-      "signature": "30c7be59",
+      "signature": "b7b07cc4",
       "lastDate": "2026-12-31",
       "bars": 1253,
       "full": {
@@ -45976,17 +45976,17 @@
             "target": 37.43550483554154,
             "setup": "ERKEN MOMENTUM DÖNÜŞÜ",
             "exitDate": "2026-12-31",
-            "exit": 34.64,
+            "exit": 34.639999,
             "reason": "period-end",
-            "netReturn": 0.03546568327929989
+            "netReturn": 0.03546565338710339
           }
         ],
         "skipped": 13,
         "count": 32,
         "winRate": 0.46875,
-        "meanReturn": 0.004953930815125813,
-        "profitFactor": 1.1867187448701733,
-        "compoundedReturn": 0.0869148457447606,
+        "meanReturn": 0.004953929880994672,
+        "profitFactor": 1.1867187096618104,
+        "compoundedReturn": 0.08691481436731108,
         "closedTradeDrawdown": 0.30383134732345884,
         "startDate": "2022-03-24",
         "endDate": "2026-12-31"
@@ -46119,26 +46119,26 @@
             "target": 37.43550483554154,
             "setup": "ERKEN MOMENTUM DÖNÜŞÜ",
             "exitDate": "2026-12-31",
-            "exit": 34.64,
+            "exit": 34.639999,
             "reason": "period-end",
-            "netReturn": 0.03546568327929989
+            "netReturn": 0.03546565338710339
           }
         ],
         "skipped": 4,
         "count": 10,
         "winRate": 0.5,
-        "meanReturn": 0.01420460906598645,
-        "profitFactor": 1.9318801805008692,
-        "compoundedReturn": 0.13036904326252818,
+        "meanReturn": 0.014204606076766801,
+        "profitFactor": 1.9318799843958914,
+        "compoundedReturn": 0.13036901063062722,
         "closedTradeDrawdown": 0.07706140689707242,
         "startDate": "2025-07-08",
         "endDate": "2026-12-31"
       },
       "stress": {
         "count": 10,
-        "meanReturn": 0.010155855746335207
+        "meanReturn": 0.010155852769048679
       },
-      "buyHoldLater": 0.07214781127614267
+      "buyHoldLater": 0.07214778032499347
     },
     "ZOREN": {
       "signature": "6d5af919",
